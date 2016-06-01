@@ -1,5 +1,5 @@
 # Getting started
-Launch **Nashfinder.java**.
+Launch **NashFinder.java**.
 
 ![User Interface]( http://i.imgur.com/KCIJ7Fg.jpg)
 

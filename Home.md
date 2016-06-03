@@ -1,8 +1,8 @@
 # Getting started
 Launch **SolveGame.java** or the **jar-file** of our _release candidates_ and pass your arguments to the program.
 
-![Example Usage 1]( http://i.imgur.com/MAK26g8.jpg)
-![Example Usage 2]( http://i.imgur.com/liMfNhn.jpg)
+![Example Usage (with specific support sets)]( http://i.imgur.com/MAK26g8.jpg)
+![Example Usage (without specific support sets)]( http://i.imgur.com/liMfNhn.jpg)
 
 The program outputs nash equilibria for the given game and (optional) for specific support sets. A nash equilibrium specifies for each player which action he should play with what probability and the expected utility he receives in this outcome.
 

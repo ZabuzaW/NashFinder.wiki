@@ -26,4 +26,4 @@ The project [JavaILP](http://javailp.sourceforge.net/) provides a nice interface
 
 * The **JNI hook** and **JavaILP** can be found in our folder _lib_. Make sure that both _jar-files_ are in the _build path_. Our **release candidates** usually already ensure this.
 * You need to have **LPSolve** installed, i.e. have its _dll_-files in your system library. You can find an installation manual for this at [LPSolve#install](http://lpsolve.sourceforge.net/5.5/Java/README.html#install)
- * We have already packed the correct _dll-files_ for _win64_ systems in our folder _lib/native_. Just copy them into your _Windows/System32_ folder.
+ * We have already packed the correct _dll-files_ for **win64 systems** in our folder _lib/native_. Just copy them into your _Windows/System32_ folder.

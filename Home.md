@@ -10,8 +10,10 @@ In the above example a resulting line may be `player1: 0.0 {H=0.5, T=0.5}`. It m
 If the result is `null`, then the program could not compute a nash equilibrium, i.e. the _LCP_ could not be solved.
 
 # Command line arguments
-* arg1 - Filename of the strategic game as json-File
+* arg1 - Path to the file of the strategic game as _json-file_
   * arg1 is a _file_
+  * _Example_: `examples/matching-pennies.json` 
 * arg2 (_optional_) - Support sets for each player to compute solutions for
   * arg1 is an _array of strings_
+  * _Example_: `[H,T][T]`, here the first player has access to actions _H_ and _T_, whereas the second player only has the action _T_.
   * If not specified, the program will compute solutions for all possible support sets

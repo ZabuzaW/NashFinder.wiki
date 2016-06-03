@@ -22,7 +22,7 @@ If the result is `null`, then the program could not compute a nash equilibrium, 
 If you are unable to built the project or error messages related to solving _LPs/LCPs/ILPs_ occur, make sure you have loaded all libraries correct.
 
 This project uses [LPSolve](http://lpsolve.sourceforge.net) as core for the computation. To be able to interact from _Java_ with _LPSolve_, you also need the **JNI hook** of _LPSolve_.
-The project [JavaILP](http://javailp.sourceforge.net/) provides a nice interface for interacting with _LPSolve_ via _Java_, this is why we also use it.
+The project [JavaILP](http://javailp.sourceforge.net/) provides a nice interface for interacting with _LPSolve_ from _Java_, this is why we also use it.
 
 * The **JNI hook** and **JavaILP** can be found in our folder _lib_. Make sure that both _jar-files_ are in the _build path_. Our release candidates usually already ensure this.
 * You need to have **LPSolve** installed, i.e. have its _dll_-Files in your systems library. You can find an installation manual for this at [LPSolve#install](http://lpsolve.sourceforge.net/5.5/Java/README.html#install)

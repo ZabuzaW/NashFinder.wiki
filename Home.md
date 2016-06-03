@@ -1,5 +1,5 @@
 # Getting started
-Launch **NashFinder.java**.
+Launch **NashFinder.java** or the **jar-file** of our _release candidates_.
 
 ![User Interface]( http://i.imgur.com/KCIJ7Fg.jpg)
 

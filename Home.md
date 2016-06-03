@@ -7,6 +7,7 @@ Launch **NashFinder.java** or the **jar-file** of our _release candidates_ and p
 The program outputs nash equilibria for the given game and (optional) for specific support sets. A nash equilibrium specifies for each player which action he should play with what probability and the expected utility he receives in this outcome.
 
 In the above example a resulting line may be `player1: 0.0 {H=0.5, T=0.5}`. It means _player1_ should play both actions with probability _50%_, his expected utility then is _0.0_.
+If the result is `null`, then the program could not compute a nash equilibrium, i.e. the _LCP_ could not be solved.
 
 # Command line arguments
 * arg1 - Filename of the strategic game as json-File

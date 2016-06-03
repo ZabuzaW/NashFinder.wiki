@@ -1,5 +1,5 @@
 # Getting started
-Launch **NashFinder.java** or the **jar-file** of our _release candidates_.
+Launch **NashFinder.java** or the **jar-file** of our _release candidates_ and pass your arguments to the program.
 
 ![User Interface]( http://i.imgur.com/KCIJ7Fg.jpg)
 

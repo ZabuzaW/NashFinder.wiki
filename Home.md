@@ -17,3 +17,8 @@ If the result is `null`, then the program could not compute a nash equilibrium, 
   * arg1 is an _array of strings_
   * _Example_: `[H,T][T]`, here the first player has access to actions _H_ and _T_, whereas the second player only has the action _T_.
   * If not specified, the program will compute solutions for all possible support sets
+
+# Troubleshooting
+If you are unable to built the project or error messages related to solving _LPs/LCPs/ILPs_ occur, make sure you have loaded all libraries correct.
+
+This project uses [LPSolve](http://lpsolve.sourceforge.net) for computation

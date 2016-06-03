@@ -1,5 +1,5 @@
 # Getting started
-Launch **NashFinder.java** or the **jar-file** of our _release candidates_ and pass your arguments to the program.
+Launch **SolveGame.java** or the **jar-file** of our _release candidates_ and pass your arguments to the program.
 
 ![Example Usage 1]( http://i.imgur.com/MAK26g8.jpg)
 ![Example Usage 2]( http://i.imgur.com/liMfNhn.jpg)
